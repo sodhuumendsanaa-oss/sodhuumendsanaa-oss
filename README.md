@@ -78,23 +78,35 @@
 - Body workout
 
 ---
+
+
 ## 🏆 Certifications
 
-<a href="https://learn.microsoft.com/api/credentials/share/en-us/Mendsanaa/714E71C59A3A51C9?sharingId=B041D458F44B9820">
-  <img src="https://learn.microsoft.com/media/learn/certification/badges/github-foundations.svg" alt="GitHub Foundations" width="120"/>
-</a>
+<p align="center">
+  <a href="https://learn.microsoft.com/api/credentials/share/en-us/Mendsanaa/714E71C59A3A51C9?sharingId=B041D458F44B9820">
+    <img src="https://learn.microsoft.com/media/learn/certification/badges/github-foundations.svg" width="100"/>
+  </a>
 
-<a href="https://catalog-education.oracle.com/ords/certview/sharebadge?id=E60471672365B80996093A2958FE80520295E680780FE7C0D54F209F073DD716">
-  <img src="https://brm-workforce.oracle.com/pdf/certview/images/SILVSE11JPN.png" alt="Oracle Java SE 11 Silver" width="120"/>
-</a>
+  <a href="https://www.credly.com/badges/ebf5e022-9472-4e8d-9ae6-751ec34c672e/public_url">
+    <img src="https://images.credly.com/size/340x340/images/00634f82-b07f-4bbd-a6bb-53de397fc3a6/image.png" width="100"/>
+  </a>
 
-<a href="https://www.credly.com/badges/ebf5e022-9472-4e8d-9ae6-751ec34c672e/public_url">
-  <img src="https://images.credly.com/size/340x340/images/00634f82-b07f-4bbd-a6bb-53de397fc3a6/image.png" alt="AWS Cloud Practitioner" width="120"/>
-</a>
+  <a href="https://catalog-education.oracle.com/ords/certview/sharebadge?id=E60471672365B80996093A2958FE80520295E680780FE7C0D54F209F073DD716">
+    <img src="https://brm-workforce.oracle.com/pdf/certview/images/SILVSE11JPN.png" width="100"/>
+  </a>
 
-<a href="https://www.credly.com/badges/cc0662e9-6743-44f1-9de2-e06d5db3343e">
-  <img src="https://images.credly.com/size/340x340/images/0e284c3f-5164-4b21-8660-0d84737941bc/image.png" alt="GitHub Foundations Credly" width="120"/>
-</a>
+  <a href="https://sodhuumendsanaa-oss.github.io/myself/images/certs/python-ce.png">
+    <img src="https://sodhuumendsanaa-oss.github.io/myself/images/certs/python-ce.png" width="100"/>
+  </a>
+
+  <a href="https://sodhuumendsanaa-oss.github.io/myself/images/certs/python-cpe.png">
+    <img src="https://sodhuumendsanaa-oss.github.io/myself/images/certs/python-cpe.png" width="100"/>
+  </a>
+
+  <a href="https://sodhuumendsanaa-oss.github.io/myself/images/certs/python-cda.png">
+    <img src="https://sodhuumendsanaa-oss.github.io/myself/images/certs/python-cda.png" width="100"/>
+  </a>
+</p>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&color=ff69b4" />
