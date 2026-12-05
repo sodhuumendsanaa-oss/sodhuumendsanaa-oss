@@ -116,6 +116,11 @@ class Mendsanaa:
   <a href="https://sodhuumendsanaa-oss.github.io/myself/images/certs/python-cpe.png"><img src="https://sodhuumendsanaa-oss.github.io/myself/images/certs/python-cpe.png" width="95"/></a>&nbsp;
   <a href="https://sodhuumendsanaa-oss.github.io/myself/images/certs/python-cda.png"><img src="https://sodhuumendsanaa-oss.github.io/myself/images/certs/python-cda.png" width="95"/></a>
 </p>
+<p align="center">
+  <a href="https://edu.google.accredible.com/c7ce3f0c-6b89-48ae-b36c-e9c506db5aab#acc.RD9mMQst">
+    <img src="https://img.shields.io/badge/Google-Certificate-4285F4?style=for-the-badge&logo=google&logoColor=white" />
+  </a>
+</p>
 
 ---
 
