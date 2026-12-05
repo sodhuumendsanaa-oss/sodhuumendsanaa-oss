@@ -94,6 +94,9 @@
   <a href="https://catalog-education.oracle.com/ords/certview/sharebadge?id=E60471672365B80996093A2958FE80520295E680780FE7C0D54F209F073DD716">
     <img src="https://brm-workforce.oracle.com/pdf/certview/images/SILVSE11JPN.png" width="100"/>
   </a>
+  <a href="https://www.credly.com/badges/cc0662e9-6743-44f1-9de2-e06d5db3343e">
+  <img src="https://images.credly.com/size/340x340/images/0e284c3f-5164-4b21-8660-0d84737941bc/image.png" width="100"/>
+  </a>
 
   <a href="https://sodhuumendsanaa-oss.github.io/myself/images/certs/python-ce.png">
     <img src="https://sodhuumendsanaa-oss.github.io/myself/images/certs/python-ce.png" width="100"/>
