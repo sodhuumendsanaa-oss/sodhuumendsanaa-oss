@@ -80,9 +80,14 @@
 ---
 ## 🏆 Certifications
 
-[![AWS Cloud Practitioner](https://learn.microsoft.com/media/learn/certification/badges/github-foundations.svg)](https://learn.microsoft.com/api/credentials/share/en-us/Mendsanaa/714E71C59A3A51C9?sharingId=B041D458F44B9820)
-
-AWS Certified Cloud Practitioner
+[![Github Foundation](https://learn.microsoft.com/media/learn/certification/badges/github-foundations.svg)](https://learn.microsoft.com/api/credentials/share/en-us/Mendsanaa/714E71C59A3A51C9?sharingId=B041D458F44B9820)
+Github Foundation
+[![Oracle Java SE](https://brm-workforce.oracle.com/pdf/certview/images/SILVSE11JPN.png)](https://brm-workforce.oracle.com/pdf/certview/images/SILVSE11JPN.png))](https://catalog-education.oracle.com/ords/certview/sharebadge?id=E60471672365B80996093A2958FE80520295E680780FE7C0D54F209F073DD716)
+Oracle Java SE
+[![AWS Cloud Practitioner](https://images.credly.com/size/340x340/images/00634f82-b07f-4bbd-a6bb-53de397fc3a6/image.png)](https://www.credly.com/badges/ebf5e022-9472-4e8d-9ae6-751ec34c672e/public_url)
+AWS Cloud Practitioner
+[![Github Foundation](https://images.credly.com/size/340x340/images/0e284c3f-5164-4b21-8660-0d84737941bc/image.png(https://images.credly.com/size/340x340/images/0e284c3f-5164-4b21-8660-0d84737941bc/image.png))](https://www.credly.com/badges/cc0662e9-6743-44f1-9de2-e06d5db3343e)
+AWS Solution Architect
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&color=ff69b4" />
 </p>
