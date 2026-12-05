@@ -78,7 +78,11 @@
 - Body workout
 
 ---
+## 🏆 Certifications
 
+[![AWS Cloud Practitioner](https://learn.microsoft.com/media/learn/certification/badges/github-foundations.svg)](https://learn.microsoft.com/api/credentials/share/en-us/Mendsanaa/714E71C59A3A51C9?sharingId=B041D458F44B9820)
+
+AWS Certified Cloud Practitioner
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&color=ff69b4" />
 </p>
